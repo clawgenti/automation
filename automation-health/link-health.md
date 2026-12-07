@@ -1,25 +1,25 @@
 # Link Health Report
 
-> Last scan: 2026-12-07 00:18 ET | Scan ID: 2026-12-07-001
+> Last scan: 2026-12-07 00:23 ET | Scan ID: 2026-12-07-002
 
 ## Summary
 
 | Metric | Value |
 |--------|-------|
 | Repos scanned | 1 |
-| Total links checked | 0 |
+| Total links checked | 226 |
 | Broken (internal) | 0 |
-| Broken (external) | 0 |
+| Broken (external) | 7 |
 | Unchecked (egress refusals) | 0 |
 | Unchecked top hosts | (none) |
-| New since last scan | +0 |
-| Fixed since last scan | -7 |
+| New since last scan | +7 |
+| Fixed since last scan | -0 |
 
 ## Trend (last 10 scans)
 
 | Date | Internal | External | Delta |
 |------|----------|----------|-------|
-| 12-07 | 0 | 0 | -7 |
+| 12-07 | 0 | 7 | +7 |
 | 11-30 | 0 | 7 | 0 |
 | 11-23 | 0 | 7 | 0 |
 | 11-16 | 0 | 7 | -2 |
@@ -30,7 +30,8 @@
 
 | Repo | Internal | External | Issues |
 |------|----------|----------|--------|
-| - | - | - | - |
+| llm-d-fast-model-actuation | 0 | 7 | 0 |
+
 
 *Issues counts open GitHub issues filed by the scanner; a broken link may not yet have an issue (due to per-run limits) or may share an issue with another link in the same file.*
 
